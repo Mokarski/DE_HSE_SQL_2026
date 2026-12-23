@@ -156,6 +156,8 @@ yadro-final-project/
 │   └── yadro_fab_backup.sql   ← резервная копия (pg_dump)
 └── report/
     └── Отчет_Финальное_задание_YADRO_FAB.docx
+└── screenshots/
+    └── Снимки экранов виртуальной машины с развернутым проектом
 ```
 
 ---
